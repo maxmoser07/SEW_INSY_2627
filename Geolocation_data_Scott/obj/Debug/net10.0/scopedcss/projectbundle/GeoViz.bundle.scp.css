@@ -1225,23 +1225,24 @@ button:disabled[b-qnp6hitdhv] {
     opacity: .09;
 }
 
-.map-link.border[b-n149vmypwy] {
-    stroke: #c9a227;
-    stroke-width: 1.15;
-    stroke-dasharray: 3 5;
-    opacity: .22;
+.map-link.country-continent[b-n149vmypwy] {
+    stroke-width: 1.2;
+    opacity: .35;      /* was .09 */
 }
 
 .map-link.city-country[b-n149vmypwy] {
-    stroke-width: .8;
-    opacity: .12;
+    stroke-width: 1;
+    opacity: .40;      /* was .12 */
+}
+
+.map-link.border[b-n149vmypwy] {
+    stroke-width: 1.5;
+    opacity: .80;      /* was .50 */
 }
 
 .map-link.near[b-n149vmypwy] {
-    stroke: #fbf024;
-    stroke-width: 1;
-    stroke-dasharray: 2 4;
-    opacity: .3;
+    stroke-width: 1.3;
+    opacity: .80;      /* was .50 */
 }
 
 .map-link.focus[b-n149vmypwy] {
@@ -1251,7 +1252,7 @@ button:disabled[b-qnp6hitdhv] {
 }
 
 .map-link.dim[b-n149vmypwy] {
-    opacity: .025;
+    opacity: .10;      /* was .025, almost invisible */
 }
 
 /* ---------------- markers ---------------- */

@@ -96,5 +96,5 @@ C:/Users/Tobias/Desktop/SCHOOL/5CHIT/SEW_INSY/MACHO5C/INSY/Geolocation_data_Scot
 /home/max/School/5CHIT/SEWINSY/Geolocation_data_Scott/obj/Debug/net10.0/GeoViz.genruntimeconfig.cache
 /home/max/School/5CHIT/SEWINSY/Geolocation_data_Scott/obj/Debug/net10.0/ref/GeoViz.dll
 /home/max/School/5CHIT/SEWINSY/Geolocation_data_Scott/obj/Debug/net10.0/compressed/ldqoffeyno-{0}-4e5g3kziba-4e5g3kziba.gz
-/home/max/School/5CHIT/SEWINSY/Geolocation_data_Scott/obj/Debug/net10.0/compressed/b49zcsd1i4-{0}-8e2ust50w6-8e2ust50w6.gz
-/home/max/School/5CHIT/SEWINSY/Geolocation_data_Scott/obj/Debug/net10.0/compressed/zlmtgrep5v-{0}-8e2ust50w6-8e2ust50w6.gz
+/home/max/School/5CHIT/SEWINSY/Geolocation_data_Scott/obj/Debug/net10.0/compressed/b49zcsd1i4-{0}-tnx80znmxh-tnx80znmxh.gz
+/home/max/School/5CHIT/SEWINSY/Geolocation_data_Scott/obj/Debug/net10.0/compressed/zlmtgrep5v-{0}-tnx80znmxh-tnx80znmxh.gz

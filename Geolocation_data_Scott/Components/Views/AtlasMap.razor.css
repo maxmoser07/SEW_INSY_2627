@@ -79,23 +79,24 @@
     opacity: .09;
 }
 
-.map-link.border {
-    stroke: #c9a227;
-    stroke-width: 1.15;
-    stroke-dasharray: 3 5;
-    opacity: .22;
+.map-link.country-continent {
+    stroke-width: 1.2;
+    opacity: .35;      /* was .09 */
 }
 
 .map-link.city-country {
-    stroke-width: .8;
-    opacity: .12;
+    stroke-width: 1;
+    opacity: .40;      /* was .12 */
+}
+
+.map-link.border {
+    stroke-width: 1.5;
+    opacity: .80;      /* was .50 */
 }
 
 .map-link.near {
-    stroke: #fbf024;
-    stroke-width: 1;
-    stroke-dasharray: 2 4;
-    opacity: .3;
+    stroke-width: 1.3;
+    opacity: .80;      /* was .50 */
 }
 
 .map-link.focus {
@@ -105,7 +106,7 @@
 }
 
 .map-link.dim {
-    opacity: .025;
+    opacity: .10;      /* was .025, almost invisible */
 }
 
 /* ---------------- markers ---------------- */
