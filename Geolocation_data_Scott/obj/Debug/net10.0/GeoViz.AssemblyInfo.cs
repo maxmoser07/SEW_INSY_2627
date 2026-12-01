@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GeoViz")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8ba754621685581acd340cfee8c5e61bc918f7d0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+59ea2f4c881a59e51960731bf5bdf662fe0353ec")]
 [assembly: System.Reflection.AssemblyProductAttribute("GeoViz")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GeoViz")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
